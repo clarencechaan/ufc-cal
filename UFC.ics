@@ -8,7 +8,7 @@ X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/ufc-fight-night-january-16-2027
 SUMMARY:UFC Fight Night: Rodriguez vs Garcia
-DTSTAMP:20261218T101814Z
+DTSTAMP:20261218T172140Z
 DTSTART:20270117T010000Z
 DESCRIPTION:Main Card\n--------------------\n• Yair Rodriguez (#8) vs. Stev
 	e Garcia (#10) @145\n• Daniel Rodriguez (#15) vs. Roberto Soldić @170\n• C
@@ -20,14 +20,14 @@ DESCRIPTION:Main Card\n--------------------\n• Yair Rodriguez (#8) vs. Stev
 	Aljarouj @125\n• Kennedy Nzechukwu vs. Elisha Ellison @265\n• Sam Hughes v
 	s. Karolina Kowalkiewicz @115\n• John Garza vs. Toshiomi Kazama @135\n\nht
 	tps://www.ufc.com/event/ufc-fight-night-january-16-2027\n\nAccurate as of 
-	Dec 18\, 5:18 AM EST
+	Dec 18\, 12:21 PM EST
 LOCATION:American Airlines Center\, Dallas\, United States
 DURATION:PT3H
 END:VEVENT
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/ufc-fight-night-january-23-2027
 SUMMARY:UFC Fight Night: Brady vs Bonfim
-DTSTAMP:20261218T101814Z
+DTSTAMP:20261218T172140Z
 DTSTART:20270124T010000Z
 DESCRIPTION:• Sean Brady (#6) vs. Gabriel Bonfim (#5) @170\n• Pat Sabatini 
 	(#13) vs. Vinicius Oliveira @145\n• Neil Magny vs. Daniil Donchenko @170\n
@@ -37,14 +37,14 @@ DESCRIPTION:• Sean Brady (#6) vs. Gabriel Bonfim (#5) @170\n• Pat Sabatini
 	iro Jimenez @145\n• Anna Melisano vs. Marina Spasić @115\n• Ty Miller vs. 
 	Christopher Alvidrez @170\n• Smilla Sundell vs. Melissa Mullins @135\n\nht
 	tps://www.ufc.com/event/ufc-fight-night-january-23-2027\n\nAccurate as of 
-	Dec 18\, 5:18 AM EST
+	Dec 18\, 12:21 PM EST
 LOCATION:Meta APEX\, Las Vegas\, United States
 DURATION:PT3H
 END:VEVENT
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/ufc-336
 SUMMARY:UFC 336: Van vs Kape
-DTSTAMP:20261218T101814Z
+DTSTAMP:20261218T172140Z
 DTSTART:20270131T010000Z
 DESCRIPTION:• Joshua Van (C) vs. Manel Kape (#1) @125\n• Carlos Prates (#2)
 	 vs. Michael Morales (#3) @170\n• Gable Steveson vs. Terrance Chatman @265
@@ -52,14 +52,14 @@ DESCRIPTION:• Joshua Van (C) vs. Manel Kape (#1) @125\n• Carlos Prates (#2)
 	Tresean Gore @185\n• Serhiy Sidey vs. Louis Lee Scott @135\n• Tanner Boser
 	 vs. José Montanha @265\n• Cam Nelson vs. Sean Clancy Jr. @170\n• Julien L
 	eblanc vs. Vlasto Čepo @185\n\nhttps://www.ufc.com/event/ufc-336\n\nAccura
-	te as of Dec 18\, 5:18 AM EST
+	te as of Dec 18\, 12:21 PM EST
 LOCATION:Scotiabank Arena\, Toronto\, Canada
 DURATION:PT3H
 END:VEVENT
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/ufc-fight-night-february-06-2027
 SUMMARY:UFC Fight Night: Salkilld vs Saint Denis
-DTSTAMP:20261218T101814Z
+DTSTAMP:20261218T172140Z
 DTSTART:20270207T010000Z
 DESCRIPTION:• Quillan Salkilld (#8) vs. Benoît Saint Denis (#7) @155\n• Bog
 	dan Guskov (#8) vs. Robert Whittaker (#10) @205\n• Modestas Bukauskas vs. 
@@ -67,28 +67,28 @@ DESCRIPTION:• Quillan Salkilld (#8) vs. Benoît Saint Denis (#7) @155\n• Bog
 	vs. Preston La Grange @185\n• Jonathan Micallef vs. Sam Patterson @170\n• 
 	Marwan Rahiki vs. JooSang Yoo @145\n• Kaan Ofli vs. Joanderson Brito @145\
 	n\nhttps://www.ufc.com/event/ufc-fight-night-february-06-2027\n\nAccurate 
-	as of Dec 18\, 5:18 AM EST
+	as of Dec 18\, 12:21 PM EST
 LOCATION:Afterpay Arena\, Sydney Olympic Park\, Australia
 DURATION:PT3H
 END:VEVENT
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/ufc-fight-night-february-13-2027
 SUMMARY:UFC Fight Night: Pyfer vs Nickal
-DTSTAMP:20261218T101814Z
+DTSTAMP:20261218T172140Z
 DTSTART:20270214T010000Z
 DESCRIPTION:• Joe Pyfer (#6) vs. Bo Nickal (#14) @185\n• Cody Garbrandt vs.
 	 Carlos Vera @135\n• Manon Fiorot (#3) vs. Wang Cong (#8) @125\n• Jovan Le
 	ka vs. Thomas Petersen @265\n• Taner Trembley vs. Manolo Zecchini @145\n• 
 	Mitch Raposo vs. Alex Perez (#15) @125\n• Sean King III vs. Ollie Schmid @
 	145\n• Cezary Oleksiejczuk vs. Ryan Loder @185\n\nhttps://www.ufc.com/even
-	t/ufc-fight-night-february-13-2027\n\nAccurate as of Dec 18\, 5:18 AM EST
+	t/ufc-fight-night-february-13-2027\n\nAccurate as of Dec 18\, 12:21 PM EST
 LOCATION:Rocket Arena\, Cleveland\, United States
 DURATION:PT3H
 END:VEVENT
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/ufc-337
 SUMMARY:UFC 337: Strickland vs Imavov 2
-DTSTAMP:20261218T101814Z
+DTSTAMP:20261218T172140Z
 DTSTART:20270221T010000Z
 DESCRIPTION:• Sean Strickland (C) vs. Nassourdine Imavov (#3) @185\n• Jorge
 	 Masvidal vs. Mike Perry @170\n• Caio Borralho (#5) vs. Gregory Rodrigues 
@@ -97,34 +97,34 @@ DESCRIPTION:• Sean Strickland (C) vs. Nassourdine Imavov (#3) @185\n• Jorge
 	unno Ferreira @185\n• Jéssica Andrade (#11) vs. Tina Black @115\n• Luis He
 	rnandez vs. Mickey Gall @185\n• Billy Quarantillo vs. Adam Livingston @155
 	\n• Mike Davis vs. Richie Miranda @155\n\nhttps://www.ufc.com/event/ufc-33
-	7\n\nAccurate as of Dec 18\, 5:18 AM EST
+	7\n\nAccurate as of Dec 18\, 12:21 PM EST
 LOCATION:Kia Center\, Orlando\, United States
 DURATION:PT3H
 END:VEVENT
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/ufc-fight-night-february-27-2027
 SUMMARY:UFC Fight Night: TBD vs TBD
-DTSTAMP:20261218T101814Z
+DTSTAMP:20261218T172140Z
 DTSTART:20270228T010000Z
 DESCRIPTION:https://www.ufc.com/event/ufc-fight-night-february-27-2027\n\nA
-	ccurate as of Dec 18\, 5:18 AM EST
+	ccurate as of Dec 18\, 12:21 PM EST
 LOCATION:Meta APEX\, Las Vegas\, United States
 DURATION:PT3H
 END:VEVENT
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/ufc-fight-night-march-06-2027
 SUMMARY:UFC Fight Night: TBD vs TBD
-DTSTAMP:20261218T101814Z
+DTSTAMP:20261218T172140Z
 DTSTART:20270307T010000Z
 DESCRIPTION:https://www.ufc.com/event/ufc-fight-night-march-06-2027\n\nAccu
-	rate as of Dec 18\, 5:18 AM EST
+	rate as of Dec 18\, 12:21 PM EST
 LOCATION:Meta APEX\, Las Vegas\, United States
 DURATION:PT3H
 END:VEVENT
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/ufc-335
 SUMMARY:UFC 335: Oliveira vs Lopes
-DTSTAMP:20261218T101814Z
+DTSTAMP:20261218T172140Z
 DTSTART:20261213T020000Z
 DESCRIPTION:Main Card\n--------------------\n• Charles Oliveira (#3) vs. Di
 	ego Lopes @155\n• Alex Pereira vs. Sergei Pavlovich (#3) @265\n• Brandon M
@@ -136,14 +136,14 @@ DESCRIPTION:Main Card\n--------------------\n• Charles Oliveira (#3) vs. Di
 	-----------\n• Jacqueline Cavalcanti (#9) vs. Michelle Montague (#11) @135
 	\n• Malcolm Wellmaker vs. John Yannis @145\n• Angela Hill (#14) vs. Shanel
 	le Dyer @115\n• Roque Conceição vs. Nilson Rojas @125\n\nhttps://www.ufc.c
-	om/event/ufc-335\n\nAccurate as of Dec 18\, 5:18 AM EST
+	om/event/ufc-335\n\nAccurate as of Dec 18\, 12:21 PM EST
 LOCATION:T-Mobile Arena\, Las Vegas\, United States
 DURATION:PT3H
 END:VEVENT
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/ufc-fight-night-december-05-2026
 SUMMARY:UFC Fight Night: Adesanya vs Kopylov
-DTSTAMP:20261218T101814Z
+DTSTAMP:20261218T172140Z
 DTSTART:20261205T180000Z
 DESCRIPTION:Main Card\n--------------------\n• Israel Adesanya (#9) vs. Rom
 	an Kopylov (#14) @185\n• Ian Machado Garry (#1) vs. Yaroslav Amosov (#12) 
@@ -155,14 +155,14 @@ DESCRIPTION:Main Card\n--------------------\n• Israel Adesanya (#9) vs. Rom
 	s. Matthieu Duclos @185\n• Bruno Silva vs. Jafel Filho @125\n• Pavel Andru
 	sca vs. Mahammadali Osmanli @135\n• Marco Tulio vs. JunYong Park @185\n• A
 	nvarbek Daniyalbekov vs. Robert Bryczek @185\n\nhttps://www.ufc.com/event/
-	ufc-fight-night-december-05-2026\n\nAccurate as of Dec 18\, 5:18 AM EST
+	ufc-fight-night-december-05-2026\n\nAccurate as of Dec 18\, 12:21 PM EST
 LOCATION:The Venue\, Riyadh\, Saudi Arabia
 DURATION:PT3H
 END:VEVENT
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/ufc-fight-night-november-21-2026
 SUMMARY:UFC Fight Night: Prochazka vs Stirling
-DTSTAMP:20261218T101814Z
+DTSTAMP:20261218T172140Z
 DTSTART:20261121T180000Z
 DESCRIPTION:Main Card\n--------------------\n• Jiří Procházka (#2) vs. Nava
 	jo Stirling (#5) @205\n• Aljamain Sterling (#4) vs. Kevin Vallejos (#9) @1
@@ -173,15 +173,15 @@ DESCRIPTION:Main Card\n--------------------\n• Jiří Procházka (#2) vs. Nava
 	• Amir Albazi (#9) vs. Alessandro Costa @125\n• Jake Matthews vs. Tahir Ab
 	dullayev @170\n• Nikolas Motta vs. Dom Mar Fan @155\n• Diyar Nurgozhay vs.
 	 Alik Lorenz @205\n• Shoaib Yousaf vs. John Mitchell @155\n\nhttps://www.u
-	fc.com/event/ufc-fight-night-november-21-2026\n\nAccurate as of Dec 18\, 5
-	:18 AM EST
+	fc.com/event/ufc-fight-night-november-21-2026\n\nAccurate as of Dec 18\, 1
+	2:21 PM EST
 LOCATION:ABHA Arena\, Doha\, Qatar
 DURATION:PT3H
 END:VEVENT
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/ufc-334
 SUMMARY:UFC 334: Gane vs Hokit
-DTSTAMP:20261218T101814Z
+DTSTAMP:20261218T172140Z
 DTSTART:20261115T020000Z
 DESCRIPTION:Main Card\n--------------------\n• Ciryl Gane (C) vs. Josh Hoki
 	t (#4) @265\n• Kayla Harrison (C) vs. Amanda Nunes @135\n• Caio Borralho (
@@ -193,14 +193,14 @@ DESCRIPTION:Main Card\n--------------------\n• Ciryl Gane (C) vs. Josh Hoki
 	----------------\n• Jared Gordon vs. Melquizael Costa @155\n• Macy Chiasso
 	n (#10) vs. Bia Mesquita (#11) @135\n• Alatengheili vs. Juan Diaz @135\n• 
 	Evan Elder vs. Samuel Sanches @155\n\nhttps://www.ufc.com/event/ufc-334\n\
-	nAccurate as of Dec 18\, 5:18 AM EST
+	nAccurate as of Dec 18\, 12:21 PM EST
 LOCATION:Madison Square Garden\, New York\, United States
 DURATION:PT3H
 END:VEVENT
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/ufc-fight-night-november-07-2026
 SUMMARY:UFC Fight Night: Cortes Acosta vs Walker
-DTSTAMP:20261218T101814Z
+DTSTAMP:20261218T172140Z
 DTSTART:20261108T010000Z
 DESCRIPTION:Main Card\n--------------------\n• Waldo Cortes Acosta (#6) vs.
 	 Johnny Walker @265\n• Tatiana Suarez (#2) vs. Virna Jandiroba (#3) @115\n
@@ -212,15 +212,15 @@ DESCRIPTION:Main Card\n--------------------\n• Waldo Cortes Acosta (#6) vs.
 	ano vs. Murtazali Magomedov @145\n• Austin Bashi vs. Carlos Calderon @145\
 	n• Mantas Kondratavičius vs. Andre Petroski @185\n• Seokhyeon Ko vs. Welli
 	ngton Turman @170\n• Jonny Parsons vs. José Souza @170\n\nhttps://www.ufc.
-	com/event/ufc-fight-night-november-07-2026\n\nAccurate as of Dec 18\, 5:18
-	 AM EST
+	com/event/ufc-fight-night-november-07-2026\n\nAccurate as of Dec 18\, 12:2
+	1 PM EST
 LOCATION:Meta APEX\, Las Vegas\, United States
 DURATION:PT3H
 END:VEVENT
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/ufc-fight-night-october-31-2026
 SUMMARY:UFC Fight Night: Moicano vs Nolan
-DTSTAMP:20261218T101814Z
+DTSTAMP:20261218T172140Z
 DTSTART:20261101T000000Z
 DESCRIPTION:Main Card\n--------------------\n• Renato Moicano (#12) vs. Tom
 	 Nolan (#14) @155\n• Randy Brown vs. Jacobe Smith @170\n• Ode' Osbourne vs
@@ -231,14 +231,14 @@ DESCRIPTION:Main Card\n--------------------\n• Renato Moicano (#12) vs. Tom
 	n• Zachary Reese vs. Mickey Gall @185\n• Nick Klein vs. Joe Kropschot @185
 	\n• Talita Alencar vs. Piera Rodriguez @115\n• Lucia Szabová vs. Tainara L
 	isboa @125\n\nhttps://www.ufc.com/event/ufc-fight-night-october-31-2026\n\
-	nAccurate as of Dec 18\, 5:18 AM EST
+	nAccurate as of Dec 18\, 12:21 PM EST
 LOCATION:Meta APEX\, Las Vegas\, United States
 DURATION:PT3H
 END:VEVENT
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/ufc-333
 SUMMARY:UFC 333: Volkanovski vs Evloev
-DTSTAMP:20261218T101814Z
+DTSTAMP:20261218T172140Z
 DTSTART:20261024T180000Z
 DESCRIPTION:Main Card\n--------------------\n• Alexander Volkanovski (C) vs
 	. Movsar Evloev (#1) @145\n• Petr Yan (C) vs. Merab Dvalishvili (#1) @135\
@@ -251,14 +251,14 @@ DESCRIPTION:Main Card\n--------------------\n• Alexander Volkanovski (C) vs
 	------------\n• Colby Thicknesse vs. Asaf Chopurov @135\n• Abubakar Vagaev
 	 vs. Jacob Malkoun @185\n• Bolaji Oki vs. Daniel Santos @145\n• Kody Steel
 	e vs. Noah Gugnon @155\n• Iasmin Lucindo vs. Nicolle Caliari @115\n\nhttps
-	://www.ufc.com/event/ufc-333\n\nAccurate as of Dec 18\, 5:18 AM EST
+	://www.ufc.com/event/ufc-333\n\nAccurate as of Dec 18\, 12:21 PM EST
 LOCATION:Etihad Arena\, Yas Island/Yas West\, United Arab Emirates
 DURATION:PT3H
 END:VEVENT
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/ufc-fight-night-october-17-2026
 SUMMARY:UFC Fight Night: Buckley vs Malott
-DTSTAMP:20261218T101814Z
+DTSTAMP:20261218T172140Z
 DTSTART:20261018T000000Z
 DESCRIPTION:Main Card\n--------------------\n• Joaquin Buckley (#10) vs. Mi
 	ke Malott (#13) @170\n• Erin Blanchfield (#4) vs. Jasmine Jasudavicius (#6
@@ -270,34 +270,34 @@ DESCRIPTION:Main Card\n--------------------\n• Joaquin Buckley (#10) vs. Mi
 	enzie Stiller @125\n• Chad Anheliger vs. Steven Koslow @135\n• Melissa Cro
 	den (#15) vs. Chelsea Chandler @135\n• Cody Chovancek vs. SuYoung You @135
 	\n\nhttps://www.ufc.com/event/ufc-fight-night-october-17-2026\n\nAccurate 
-	as of Dec 18\, 5:18 AM EST
+	as of Dec 18\, 12:21 PM EST
 LOCATION:Rogers Place\, Edmonton\, Canada
 DURATION:PT3H
 END:VEVENT
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/ufc-fight-night-march-20-2027
 SUMMARY:UFC Fight Night: TBD vs TBD
-DTSTAMP:20261218T101814Z
+DTSTAMP:20261218T172140Z
 DTSTART:20270320T200000Z
 DESCRIPTION:https://www.ufc.com/event/ufc-fight-night-march-20-2027\n\nAccu
-	rate as of Dec 18\, 5:18 AM EST
+	rate as of Dec 18\, 12:21 PM EST
 LOCATION:The O2\, London\, United Kingdom
 DURATION:PT3H
 END:VEVENT
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/ufc-fight-night-march-27-2027
 SUMMARY:UFC Fight Night: TBD vs TBD
-DTSTAMP:20261218T101814Z
+DTSTAMP:20261218T172140Z
 DTSTART:20270328T020000Z
 DESCRIPTION:https://www.ufc.com/event/ufc-fight-night-march-27-2027\n\nAccu
-	rate as of Dec 18\, 5:18 AM EST
+	rate as of Dec 18\, 12:21 PM EST
 LOCATION:IG Arena\, Nagoya\, Japan
 DURATION:PT3H
 END:VEVENT
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/ufc-fight-night-october-10-2026
 SUMMARY:UFC Fight Night: Allen vs Duncan
-DTSTAMP:20261218T101814Z
+DTSTAMP:20261218T172140Z
 DTSTART:20261011T000000Z
 DESCRIPTION:Main Card\n--------------------\n• Brendan Allen (#4) vs. Chris
 	tian Leroy Duncan (#10) @185\n• Matheus Camilo vs. Jai Herbert @155\n• Loo
@@ -308,14 +308,14 @@ DESCRIPTION:Main Card\n--------------------\n• Brendan Allen (#4) vs. Chris
 	@170\n• Felipe Franco vs. Brendson Ribeiro @205\n• Allen Frye Jr. vs. RJ H
 	arris @265\n• Alice Pereira vs. Daria Zhelezniakova (#15) @135\n• Ernesta 
 	Kareckaitė vs. Melissa Gatto @125\n\nhttps://www.ufc.com/event/ufc-fight-n
-	ight-october-10-2026\n\nAccurate as of Dec 18\, 5:18 AM EST
+	ight-october-10-2026\n\nAccurate as of Dec 18\, 12:21 PM EST
 LOCATION:Meta APEX\, Las Vegas\, United States
 DURATION:PT3H
 END:VEVENT
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/ufc-332
 SUMMARY:UFC 332: Silva vs Wang
-DTSTAMP:20261218T101814Z
+DTSTAMP:20261218T172140Z
 DTSTART:20261004T000000Z
 DESCRIPTION:Main Card\n--------------------\n• Natalia Silva (#1) vs. Wang 
 	Cong (#8) @125\n• Deiveson Figueiredo (#9) vs. Payton Talbott (#12) @135\n
@@ -327,15 +327,15 @@ DESCRIPTION:Main Card\n--------------------\n• Natalia Silva (#1) vs. Wang
 	\n--------------------\n• Johnny Walker vs. Mick Parkin @265\n• Jacobe Smi
 	th vs. Bruce Whitehead @170\n• Rafael Dos Anjos vs. Alexander Hernandez @1
 	55\n• Marvin Vettori vs. Ismail Naurdiev @185\n• Court McGee vs. Eric Nola
-	n @170\n\nhttps://www.ufc.com/event/ufc-332\n\nAccurate as of Dec 18\, 5:1
-	8 AM EST
+	n @170\n\nhttps://www.ufc.com/event/ufc-332\n\nAccurate as of Dec 18\, 12:
+	21 PM EST
 LOCATION:Delta Center\, Salt Lake City\, United States
 DURATION:PT3H
 END:VEVENT
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/ufc-fight-night-september-26-2026
 SUMMARY:UFC Fight Night: Rosas Jr. vs Barcelos
-DTSTAMP:20261218T101814Z
+DTSTAMP:20261218T172140Z
 DTSTART:20260927T000000Z
 DESCRIPTION:Main Card\n--------------------\n• Raul Rosas Jr. (#12) vs. Rao
 	ni Barcelos (#13) @135\n• Norma Dumont (#4) vs. Ailin Perez (#5) @135\n• L
@@ -346,14 +346,14 @@ DESCRIPTION:Main Card\n--------------------\n• Raul Rosas Jr. (#12) vs. Rao
 	wards @205\n• Elves Brener vs. Josiah Harrell @155\n• Montel Jackson vs. R
 	icky Simon @135\n• John Castaneda vs. Alatengheili @135\n• Vanessa Demopou
 	los vs. Yazmin Jauregui @115\n\nhttps://www.ufc.com/event/ufc-fight-night-
-	september-26-2026\n\nAccurate as of Dec 18\, 5:18 AM EST
+	september-26-2026\n\nAccurate as of Dec 18\, 12:21 PM EST
 LOCATION:Meta APEX\, Las Vegas\, United States
 DURATION:PT3H
 END:VEVENT
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/cryptocom-ufc-331
 SUMMARY:UFC 331: Van vs Pantoja 2
-DTSTAMP:20261218T101814Z
+DTSTAMP:20261218T172140Z
 DTSTART:20260920T010000Z
 DESCRIPTION:Main Card\n--------------------\n• Joshua Van (C) vs. Alexandre
 	 Pantoja (#1) @125\n• Arman Tsarukyan (#2) vs. Mauricio Ruffy (#7) @155\n•
@@ -365,14 +365,14 @@ DESCRIPTION:Main Card\n--------------------\n• Joshua Van (C) vs. Alexandre
 	(3.5 hrs before Main)\n--------------------\n• Edmen Shahbazyan vs. Brunno
 	 Ferreira @185\n• Casey O'Neill (#12) vs. Eduarda Moura (#13) @125\n• Giga
 	 Chikadze vs. Joanderson Brito @145\n\nhttps://www.ufc.com/event/cryptocom
-	-ufc-331\n\nAccurate as of Dec 18\, 5:18 AM EST
+	-ufc-331\n\nAccurate as of Dec 18\, 12:21 PM EST
 LOCATION:Crypto.com Arena\, Los Angeles\, United States
 DURATION:PT3H
 END:VEVENT
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/ufc-fight-night-september-12-2026
 SUMMARY:Noche UFC: Silva vs Delgado
-DTSTAMP:20261218T101814Z
+DTSTAMP:20261218T172140Z
 DTSTART:20260912T210000Z
 DESCRIPTION:Main Card\n--------------------\n• Jean Silva (#6) vs. Jose Mig
 	uel Delgado @145\n• Brandon Moreno (#8) vs. Joseph Morales @125\n• Tommy M
@@ -384,14 +384,14 @@ DESCRIPTION:Main Card\n--------------------\n• Jean Silva (#6) vs. Jose Mig
 	ose vs. Tommy Gantt @155\n• Rafa Garcia vs. Rongzhu @155\n• Sean King III 
 	vs. Jessie Rosas @145\n• JJ Aldrich (#15) vs. Regina Tarin @125\n\nhttps:/
 	/www.ufc.com/event/ufc-fight-night-september-12-2026\n\nAccurate as of Dec
-	 18\, 5:18 AM EST
+	 18\, 12:21 PM EST
 LOCATION:Desert Diamond Arena\, Glendale\, United States
 DURATION:PT3H
 END:VEVENT
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/ufc-fight-night-september-05-2026
 SUMMARY:UFC Fight Night: Hooker vs Parnasse
-DTSTAMP:20261218T101814Z
+DTSTAMP:20261218T172140Z
 DTSTART:20260905T190000Z
 DESCRIPTION:Main Card\n--------------------\n• Dan Hooker (#10) vs. Salahdi
 	ne Parnasse @155\n• Farès Ziam vs. Axel Sola @155\n• Michael Venom Page (#
@@ -403,14 +403,14 @@ DESCRIPTION:Main Card\n--------------------\n• Dan Hooker (#10) vs. Salahdi
 	n• Michael Aljarouj vs. Fabia Sintes @125\n• Nora Cornolle (#13) vs. Klaud
 	ia Syguła @135\n• Matthieu Duclos vs. Luis Felipe Dias @185\n• Delphine Be
 	nouaich vs. Sofia Montenegro @115\n\nhttps://www.ufc.com/event/ufc-fight-n
-	ight-september-05-2026\n\nAccurate as of Dec 18\, 5:18 AM EST
+	ight-september-05-2026\n\nAccurate as of Dec 18\, 12:21 PM EST
 LOCATION:Accor Arena\, Paris\, France
 DURATION:PT3H
 END:VEVENT
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/ufc-fight-night-august-29-2026
 SUMMARY:UFC Fight Night: Nurmagomedov vs Song
-DTSTAMP:20261218T101814Z
+DTSTAMP:20261218T172140Z
 DTSTART:20260829T100000Z
 DESCRIPTION:Main Card\n--------------------\n• Umar Nurmagomedov (#3) vs. S
 	ong Yadong (#6) @135\n• Yan Xiaonan (#4) vs. Denise Gomes (#14) @115\n• Ao
@@ -421,17 +421,17 @@ DESCRIPTION:Main Card\n--------------------\n• Umar Nurmagomedov (#3) vs. S
 	ean Woodson @145\n• Xiao Long vs. Francesco Nuzzi @135\n• Lawrence Lui vs.
 	 Hector Santiago @135\n• Xiong Jingnan vs. Julia Polastri @115\n• Ding Men
 	g vs. Cam Nelson @170\n\nhttps://www.ufc.com/event/ufc-fight-night-august-
-	29-2026\n\nAccurate as of Dec 18\, 5:18 AM EST
+	29-2026\n\nAccurate as of Dec 18\, 12:21 PM EST
 LOCATION:Oriental Sports Center\, Pudong District\, China
 DURATION:PT3H
 END:VEVENT
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/road-to-ufc-season-5-semifinals
 SUMMARY:Road To UFC: Maheshate vs Flowers
-DTSTAMP:20261218T101814Z
+DTSTAMP:20261218T172140Z
 DTSTART:20260828T090000Z
 DESCRIPTION:Main Card\n--------------------\n\n\n\nhttps://www.ufc.com/even
-	t/road-to-ufc-season-5-semifinals\n\nAccurate as of Dec 18\, 5:18 AM EST
+	t/road-to-ufc-season-5-semifinals\n\nAccurate as of Dec 18\, 12:21 PM EST
 DURATION:PT3H
 END:VEVENT
 END:VCALENDAR
